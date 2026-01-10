@@ -1,0 +1,254 @@
+:root {
+    --text-color: #599568;
+    --link-color: #417894;
+    --background-color: #f2f7f3d5;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body{
+    font-family: 'Host Grotesk', sans-serif;
+    background-color: var(--background-color);
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+/*Navigation*/
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    height: 80px;
+}
+
+nav .left a{
+    color: var(--text-color);
+    font-size: 25px;
+    font-weight: 600;
+}
+
+nav .right a{
+    color: var(--text-color);
+    margin: 0 12px;
+}
+
+/*About me*/
+.about-me {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 50px;
+    margin: 50px 0;
+    gap: 30px;
+    margin-bottom: 100px;
+}
+
+.about-me .text h2 {
+    font-size: 40px;
+}
+
+.about-me .text {
+    flex: 5;
+}
+
+.about-me .text p {
+    margin-top: 10px;
+}
+
+
+.about-me .text .links {
+    margin-top: 15px;
+}
+
+.about-me .text .links a {
+    display:inline-block;
+    padding: 5px 10px;
+    border: 2px solid var(--text-color);
+    border-radius: 5px;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    transition: .1s;
+}
+
+.about-me .text .links a:hover{
+    color: var(--link-color);
+    border:2px solid var(--link-color);
+
+}
+
+.about-me .headshot {
+    flex: 2;
+    display: flex;
+    justify-content: right;
+}
+
+.about-me .headshot img{
+    border-radius: 100%;
+}
+
+/*Skills section*/
+.skills-section {
+    padding: 0 50px;
+    margin-bottom: 100px;
+
+}
+
+.skills-section h2{
+    text-align: center;
+    font-size: 35px;
+
+}
+
+.skills-section .text{
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.skills-section .cells{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.skills-section .cells .cell {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 200px;
+    padding: 10px 20px;
+    margin: 10px;
+    border: 1.5px solid var(--text-color);
+    border-radius: 5px;
+    gap: 10px;
+    color: var(--text-color);
+}
+
+/*Contact*/
+.contact-section {
+    padding: 0 50px;
+    margin-bottom: 100px;
+}
+
+.contact-section h2 {
+    font-size: 35px;
+}
+
+.contact-section .group {
+    display: flex;
+    gap: 50px;
+}
+
+.contact-section .group .text{
+    flex: 3;
+    margin-top: 20px;
+}
+
+.contact-section .group form {
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+}
+
+.contact-section .group form input, 
+.contact-section .group form textarea{
+    font-family: 'Host Grotesk', sans-serif;
+    border: 2px solid var(--text-color);
+    background-color: transparent;
+    padding: 10px;
+    margin-bottom: 15px;
+    outline:none;
+    resize:none;
+}
+
+.contact-section .group form button{
+    font-size: 16px;
+    font-family: 'Host Grotesk', sans-serif;
+    color: #fff;
+    background-color: var(--text-color);
+    border: none;
+    height:50px;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.contact-section .group form button:hover {
+    filter:brightness(.9);
+}
+
+
+@media (max-width: 850px) {
+    /*About me section*/
+    .about-me .text h2 {
+        font-size: 35px;
+    }
+}
+
+@media (max-width: 740px) {
+    /*About me section*/
+    .about-me {
+        flex-direction: column-reverse;
+    }
+
+    .about-me .headshot img {
+        width: 300px;
+    }
+
+    /*contact*/
+    .contact-section .group{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 600px) {
+    /*Navigation */
+    nav {
+        padding: 0 20px;
+
+    }
+
+    nav .right a {
+        font-size: 22px;
+    }
+
+    nav .right a span{
+        display: none;
+    }
+
+    /*about me section*/
+    .about-me {
+        padding: 0 20px;
+    }
+    .about-me .text h2 {
+        font-size: 30px;
+    } 
+
+    /*Skills*/
+    .skills-section {
+        padding: 0 20px;
+    }
+
+    .skills-section .cells .cell span{
+        font-size: 16px;
+
+    }
+
+    /*contact*/
+    .contact-section .group{
+        padding: 0 20px;
+    }
+
+}
